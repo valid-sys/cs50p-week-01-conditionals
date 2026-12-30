@@ -13,7 +13,7 @@ Lecture practice scripts and Problem Set 1 solutions covering `if`/`elif`/`else`
 ## How to Run
 Run any problem set script from the root folder using Python 3:
 ```bash
-python problem_set01/deep.py
+python3 problem_set01/deep.py
 ```
 
 ## Example Output
