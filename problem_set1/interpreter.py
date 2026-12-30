@@ -1,5 +1,5 @@
 expression = input("Expression: ").strip()
-x_str, op, z_str = expression.split(" ")
+x_str, op, z_str = expression.split()
 
 x = int(x_str)
 z = int(z_str)
